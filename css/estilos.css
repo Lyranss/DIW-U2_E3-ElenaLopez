@@ -15,26 +15,26 @@ a { color: #8A5A2B; }
 .titular { font-size: 34px; font-weight: bold; margin-bottom: 12px; }
 .subtitulo { color: #6B5B4E; max-width: 640px; margin: 0 auto 24px; }
 
-.boton { display: inline-block; padding: 10px 18px; background: #C8A27A; color: #FFFFFF; text-decoration: none;
+.boton { display: inline-block; padding: 10px 18px; background: #C8A27A; color: #3B2A20;; text-decoration: none;
   border-radius: 4px; cursor: pointer; font-size: 15px; }
 
 .bloques { display: flex; gap: 24px; padding: 0 32px 48px; }
 .bloque { flex: 1; min-width: 280px; background: #FFFFFF; padding: 20px; border-radius: 6px; }
 .bloque img { width: 100%; height: 120px; object-fit: cover; background: #EFE4D3; }
-.secundario { color: #A08C78; font-size: 14px; }
+.secundario { color: #6B5B4E;; font-size: 14px; }
 
 .contenido { padding: 32px; }
 .filtros { margin: 16px 0 24px; }
 .filtro { display: inline-block; padding: 6px 14px; margin-right: 8px; border-radius: 16px; background: #FFFFFF; cursor: pointer; font-size: 14px; }
-.filtro.activo { background: #C8A27A; color: #FFFFFF; }
+.filtro.activo { background: #C8A27A; color: #3B2A20; }
 
 .catalogo { display: grid; grid-template-columns: repeat(4, 260px); gap: 20px; }
 .producto { background: #FFFFFF; padding: 16px; border-radius: 6px; }
 .producto img { width: 100%; height: 160px; object-fit: cover; background: #EFE4D3; }
 .producto h4 { margin: 12px 0 4px; font-size: 17px; }
 .precio { font-size: 18px; font-weight: bold; }
-.oferta { color: #E07B53; }
-.antes { color: #B5A99A; text-decoration: line-through; font-size: 14px; font-weight: normal; }
+.oferta { color: #9C4528; }
+.antes { color: #6B5B4E; text-decoration: line-through; font-size: 14px; font-weight: normal; }
 
 .carrito { margin-top: 32px; background: #FFFFFF; padding: 20px; border-radius: 6px; max-width: 560px; }
 .carrito ul { list-style: none; padding: 0; }
@@ -47,5 +47,5 @@ a { color: #8A5A2B; }
 
 .aviso { position: fixed; right: 24px; bottom: 24px; background: #3B2A20; color: #FFFFFF; padding: 12px 18px; border-radius: 4px; display: none; }
 
-.pie { background: #3B2A20; color: #7A6A5C; padding: 20px 32px; font-size: 13px; }
-.pie a { color: #7A6A5C; }
+.pie { background: #3B2A20; color: #FFFFFF; padding: 20px 32px; font-size: 13px; }
+.pie a { color: #FFFFFF; }
