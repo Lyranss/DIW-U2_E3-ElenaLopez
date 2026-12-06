@@ -5,6 +5,9 @@ function precioTexto(n) { return n.toFixed(2).replace('.', ',') + ' €'; }
 
 function pintarCarrito() {
   var ul = document.getElementById('lineas-carrito');
+  var foco = document.activeElement;
+  var idFoco = foco.dataset.id;
+  var direccion = foco.dataset.d;
   var total = 0;
   ul.innerHTML = '';
   Object.keys(carrito).forEach(function (id) {
@@ -13,9 +16,16 @@ function pintarCarrito() {
     var li = document.createElement('li');
     li.innerHTML = '<span class="cantidad"><button type="button" aria-label="Disminuir cantidad de ' + l.nombre + '" data-id="' + id + '" data-d="-1">-</button> ' + l.cantidad +
       ' <button type="button" aria-label="Aumentar cantidad de ' + l.nombre + '" data-id="' + id + '" data-d="1">+</button></span> ' + l.nombre + ' · ' + precioTexto(l.precio * l.cantidad);
-      ul.appendChild(li);
+    ul.appendChild(li);
   });
   document.getElementById('total').textContent = precioTexto(total);
+  var botones = ul.querySelectorAll('button');
+
+  botones.forEach(function (b) {
+    if (b.dataset.id === idFoco && b.dataset.d === direccion) {
+      b.focus();
+    }
+  });
 }
 
 var temporizador;
