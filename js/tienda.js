@@ -11,9 +11,9 @@ function pintarCarrito() {
     var l = carrito[id];
     total += l.precio * l.cantidad;
     var li = document.createElement('li');
-    li.innerHTML = '<span class="cantidad"><button data-id="' + id + '" data-d="-1">-</button> ' + l.cantidad +
-      ' <button data-id="' + id + '" data-d="1">+</button></span> ' + l.nombre + ' · ' + precioTexto(l.precio * l.cantidad);
-    ul.appendChild(li);
+    li.innerHTML = '<span class="cantidad"><button type="button" aria-label="Disminuir cantidad de ' + l.nombre + '" data-id="' + id + '" data-d="-1">-</button> ' + l.cantidad +
+      ' <button type="button" aria-label="Aumentar cantidad de ' + l.nombre + '" data-id="' + id + '" data-d="1">+</button></span> ' + l.nombre + ' · ' + precioTexto(l.precio * l.cantidad);
+      ul.appendChild(li);
   });
   document.getElementById('total').textContent = precioTexto(total);
 }
@@ -52,8 +52,14 @@ document.getElementById('lineas-carrito').addEventListener('click', function (e)
 
 document.querySelectorAll('.filtro').forEach(function (f) {
   f.addEventListener('click', function () {
-    document.querySelectorAll('.filtro').forEach(function (x) { x.classList.remove('activo'); });
+    document.querySelectorAll('.filtro').forEach(function (x) {
+      x.classList.remove('activo');
+      x.setAttribute('aria-pressed', 'false');
+    });
+
     f.classList.add('activo');
+    f.setAttribute('aria-pressed', 'true');
+
     var t = f.textContent;
     document.querySelectorAll('.producto').forEach(function (p) {
       var txt = p.querySelector('.secundario').textContent;
