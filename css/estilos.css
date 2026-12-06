@@ -49,3 +49,27 @@ border: none; }
 
 .pie { background: #3B2A20; color: #FFFFFF; padding: 20px 32px; font-size: 13px; }
 .pie a { color: #FFFFFF; }
+
+@media (max-width: 600px) {
+  .cabecera {
+    flex-wrap: wrap;
+    padding: 12px 16px;
+  }
+
+  .icono-carrito {
+    margin-left: auto;
+  }
+
+  .menu {
+    order: 3;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 16px;
+  }
+
+  .menu a {
+    margin: 0;
+  }
+}
