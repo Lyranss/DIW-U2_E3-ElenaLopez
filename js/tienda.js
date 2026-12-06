@@ -84,11 +84,45 @@ document.querySelectorAll('.filtro').forEach(function (f) {
 
 document.getElementById('confirmar').addEventListener('click', function () {
   var ok = true;
-  ['email', 'cp'].forEach(function (id) { document.getElementById(id).classList.remove('error'); });
   var email = document.getElementById('email');
   var cp = document.getElementById('cp');
-  if (email.value.indexOf('@') < 0) { email.classList.add('error'); ok = false; }
-  if (!/^\d{5}$/.test(cp.value)) { cp.classList.add('error'); ok = false; }
-  if (!document.getElementById('privacidad').checked) ok = false;
-  if (ok) avisar('Pedido confirmado. Gracias.');
+  var privacidad = document.getElementById('privacidad');
+
+  document.getElementById('error-email').textContent = '';
+  document.getElementById('error-cp').textContent = '';
+  document.getElementById('error-privacidad').textContent = '';
+
+  email.removeAttribute('aria-invalid');
+  cp.removeAttribute('aria-invalid');
+  privacidad.removeAttribute('aria-invalid');
+
+  if (email.value.indexOf('@') < 0) {
+    email.setAttribute('aria-invalid', 'true');
+    document.getElementById('error-email').textContent = 'Introduce un correo electrónico válido.';
+    ok = false;
+  }
+
+  if (!/^\d{5}$/.test(cp.value)) {
+    cp.setAttribute('aria-invalid', 'true');
+    document.getElementById('error-cp').textContent = 'El código postal debe tener cinco cifras.';
+    ok = false;
+  }
+
+  if (!privacidad.checked) {
+    privacidad.setAttribute('aria-invalid', 'true');
+    document.getElementById('error-privacidad').textContent = 'Debes aceptar la política de privacidad.';
+    ok = false;
+  }
+
+  if (ok) {
+  avisar('Pedido confirmado. Gracias.');
+} else {
+  if (email.getAttribute('aria-invalid') === 'true') {
+    email.focus();
+  } else if (cp.getAttribute('aria-invalid') === 'true') {
+    cp.focus();
+  } else {
+    privacidad.focus();
+  }
+}
 });

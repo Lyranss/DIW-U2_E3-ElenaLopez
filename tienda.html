@@ -1,97 +1,108 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tienda | Tostadero Alcor</title>
-<meta name="description" content="Descubre los cafés y productos de Tostadero Alcor y encuentra tu próximo café favorito.">
-<link rel="stylesheet" href="css/estilos.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda | Tostadero Alcor</title>
+  <meta name="description"
+    content="Descubre los cafés y productos de Tostadero Alcor y encuentra tu próximo café favorito.">
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
+
 <body>
 
-<header class="cabecera">
-  <a href="index.html" class="logo"><img src="img/logo.svg" width="150" height="44" alt="Ir a Inicio"></a>
-  <div class="menu">
-    <a href="index.html">Inicio</a>
-    <a href="tienda.html" class="activo">Tienda</a>
-    <a href="index.html#tueste">El tueste</a>
-    <a href="index.html#tiendas">Tiendas</a>
-  </div>
-  <a href="#carrito" class="icono-carrito"><img src="img/carrito.svg" width="26" height="26" alt="Ir al Carrito"></a>
-</header>
+  <header class="cabecera">
+    <a href="index.html" class="logo"><img src="img/logo.svg" width="150" height="44" alt="Ir a Inicio"></a>
+    <div class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html" class="activo">Tienda</a>
+      <a href="index.html#tueste">El tueste</a>
+      <a href="index.html#tiendas">Tiendas</a>
+    </div>
+    <a href="#carrito" class="icono-carrito"><img src="img/carrito.svg" width="26" height="26" alt="Ir al Carrito"></a>
+  </header>
 
-<main class="contenido">
+  <main class="contenido">
 
-  <h1 class="titular">Tienda</h1>
+    <h1 class="titular">Tienda</h1>
 
-  <div class="filtros">
-    <button type="button" class="filtro activo" aria-pressed="true">Todo</button>
-    <button type="button" class="filtro" aria-pressed="false">Café en grano</button>
-    <button type="button" class="filtro" aria-pressed="false">Café molido</button>
-    <button type="button" class="filtro" aria-pressed="false">Accesorios</button>
-  </div>
-
-  <div class="catalogo">
-
-    <div class="producto" data-id="1" data-nombre="Etiopía Yirgacheffe 250 g" data-precio="11.50">
-      <img src="img/etiopia.svg" alt="">
-      <h2>Etiopía Yirgacheffe</h2>
-      <p class="secundario">Origen: Etiopía · Tueste claro · Grano 250 g</p>
-      <p class="precio">11,50 €</p>
-      <button class="boton anadir">Añadir al carrito</button>
+    <div class="filtros">
+      <button type="button" class="filtro activo" aria-pressed="true">Todo</button>
+      <button type="button" class="filtro" aria-pressed="false">Café en grano</button>
+      <button type="button" class="filtro" aria-pressed="false">Café molido</button>
+      <button type="button" class="filtro" aria-pressed="false">Accesorios</button>
     </div>
 
-    <div class="producto" data-id="2" data-nombre="Colombia Huila 250 g" data-precio="10.90">
-      <img src="img/colombia.svg" alt="">
-      <h2>Colombia Huila</h2>
-      <p class="secundario">Origen: Colombia · Tueste medio · Molido 250 g</p>
-      <p class="precio oferta">9,90 € <span class="antes">10,90 €</span></p>
-      <button class="boton anadir">Añadir al carrito</button>
+    <div class="catalogo">
+
+      <div class="producto" data-id="1" data-nombre="Etiopía Yirgacheffe 250 g" data-precio="11.50">
+        <img src="img/etiopia.svg" alt="">
+        <h2>Etiopía Yirgacheffe</h2>
+        <p class="secundario">Origen: Etiopía · Tueste claro · Grano 250 g</p>
+        <p class="precio">11,50 €</p>
+        <button class="boton anadir">Añadir al carrito</button>
+      </div>
+
+      <div class="producto" data-id="2" data-nombre="Colombia Huila 250 g" data-precio="10.90">
+        <img src="img/colombia.svg" alt="">
+        <h2>Colombia Huila</h2>
+        <p class="secundario">Origen: Colombia · Tueste medio · Molido 250 g</p>
+        <p class="precio oferta">9,90 € <span class="antes">10,90 €</span></p>
+        <button class="boton anadir">Añadir al carrito</button>
+      </div>
+
+      <div class="producto" data-id="3" data-nombre="Brasil Cerrado 1 kg" data-precio="34.00">
+        <img src="img/brasil.svg" alt="">
+        <h2>Brasil Cerrado</h2>
+        <p class="secundario">Origen: Brasil · Tueste medio-oscuro · Grano 1 kg</p>
+        <p class="precio">34,00 €</p>
+        <button class="boton anadir">Añadir al carrito</button>
+      </div>
+
+      <div class="producto" data-id="4" data-nombre="Molinillo manual cerámico" data-precio="39.00">
+        <img src="img/molinillo.svg" alt="">
+        <h2>Molinillo manual cerámico</h2>
+        <p class="secundario">Accesorio · Muela cerámica regulable</p>
+        <p class="precio">39,00 €</p>
+        <button class="boton anadir">Añadir al carrito</button>
+      </div>
+
     </div>
 
-    <div class="producto" data-id="3" data-nombre="Brasil Cerrado 1 kg" data-precio="34.00">
-      <img src="img/brasil.svg" alt="">
-      <h2>Brasil Cerrado</h2>
-      <p class="secundario">Origen: Brasil · Tueste medio-oscuro · Grano 1 kg</p>
-      <p class="precio">34,00 €</p>
-      <button class="boton anadir">Añadir al carrito</button>
+    <div class="carrito" id="carrito">
+      <h2>Tu carrito</h2>
+      <ul id="lineas-carrito"></ul>
+      <p class="total">Total: <span id="total">0,00 €</span></p>
     </div>
 
-    <div class="producto" data-id="4" data-nombre="Molinillo manual cerámico" data-precio="39.00">
-      <img src="img/molinillo.svg" alt="">
-      <h2>Molinillo manual cerámico</h2>
-      <p class="secundario">Accesorio · Muela cerámica regulable</p>
-      <p class="precio">39,00 €</p>
-      <button class="boton anadir">Añadir al carrito</button>
+    <div class="registro">
+      <h2>Crea tu cuenta para finalizar el pedido</h2>
+      <form id="form-registro" novalidate>
+        <input type="text" id="nombre" placeholder="Nombre y apellidos">
+        <input type="text" id="email" placeholder="Correo electrónico *" aria-describedby="error-email">
+        <p id="error-email" style="color: #B3261E;"></p>
+
+        <input type="text" id="cp" placeholder="Código postal *" aria-describedby="error-cp">
+        <p id="error-cp" style="color: #B3261E;"></p>
+
+        <input type="checkbox" id="privacidad" aria-describedby="error-privacidad">
+        <label for="privacidad">Acepto la política de privacidad</label>
+        <p id="error-privacidad" style="color: #B3261E;"></p>
+        <button type="button" class="boton" id="confirmar">Confirmar pedido</button>
+      </form>
     </div>
 
-  </div>
+  </main>
 
-  <div class="carrito" id="carrito">
-    <h2>Tu carrito</h2>
-    <ul id="lineas-carrito"></ul>
-    <p class="total">Total: <span id="total">0,00 €</span></p>
-  </div>
+  <p class="aviso" id="aviso" role="status"></p>
 
-  <div class="registro">
-    <h2>Crea tu cuenta para finalizar el pedido</h2>
-    <form id="form-registro" novalidate>
-      <input type="text" id="nombre" placeholder="Nombre y apellidos">
-      <input type="text" id="email" placeholder="Correo electrónico *">
-      <input type="text" id="cp" placeholder="Código postal *">
-      <input type="checkbox" id="privacidad"> <label for="privacidad">Acepto la política de privacidad</label>
-      <button type="button" class="boton" id="confirmar">Confirmar pedido</button>
-    </form>
-  </div>
+  <footer class="pie">
+    <p>Tostadero Alcor · Empresa ficticia creada para la tarea E3 de DIW · <a href="#">Política de privacidad y
+        cookies</a> · <a href="#">Accesibilidad</a></p>
+  </footer>
 
-</main>
-
-<p class="aviso" id="aviso" role="status"></p>
-
-<footer class="pie">
-  <p>Tostadero Alcor · Empresa ficticia creada para la tarea E3 de DIW · <a href="#">Política de privacidad y cookies</a> · <a href="#">Accesibilidad</a></p>
-</footer>
-
-<script src="js/tienda.js"></script>
+  <script src="js/tienda.js"></script>
 </body>
+
 </html>
