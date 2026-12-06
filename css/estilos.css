@@ -45,7 +45,7 @@ border: none; }
 .registro input[type=text] { display: block; width: 100%; margin-bottom: 12px; padding: 10px; border: 1px solid #E6DCCF; font-size: 15px; }
 .registro input.error { border-color: #D9534F; }
 
-.aviso { position: fixed; right: 24px; bottom: 24px; background: #3B2A20; color: #FFFFFF; padding: 12px 18px; border-radius: 4px; display: none; }
+.aviso { position: fixed; right: 24px; bottom: 24px; background: #3B2A20; color: #FFFFFF; padding: 12px 18px; border-radius: 4px; }
 
 .pie { background: #3B2A20; color: #FFFFFF; padding: 20px 32px; font-size: 13px; }
 .pie a { color: #FFFFFF; }

@@ -18,11 +18,17 @@ function pintarCarrito() {
   document.getElementById('total').textContent = precioTexto(total);
 }
 
+var temporizador;
+
 function avisar(texto) {
   var a = document.getElementById('aviso');
+
+  clearTimeout(temporizador);
   a.textContent = texto;
-  a.style.display = 'block';
-  setTimeout(function () { a.style.display = 'none'; }, 2500);
+
+  temporizador = setTimeout(function () {
+    a.textContent = '';
+  }, 5000);
 }
 
 document.querySelectorAll('.anadir').forEach(function (b) {
@@ -32,7 +38,7 @@ document.querySelectorAll('.anadir').forEach(function (b) {
     if (!carrito[id]) carrito[id] = { nombre: p.dataset.nombre, precio: parseFloat(p.dataset.precio), cantidad: 0 };
     carrito[id].cantidad++;
     pintarCarrito();
-    avisar('Añadido al carrito');
+    avisar(carrito[id].nombre + ' añadido al carrito. Total: ' + precioTexto(carrito[id].precio * carrito[id].cantidad));
   });
 });
 
